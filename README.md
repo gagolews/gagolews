@@ -1,4 +1,4 @@
-# Prof. [Marek Gagolewski](https://www.gagolewski.com/)
+# A/Prof. [Marek Gagolewski](https://www.gagolewski.com/)
 
 *My current research interests are related to data science, with a focus on modelling complex phenomena, developing usable, general-purpose algorithms, studying their analytical properties, and finding out how people (laymen, decision makers, students, and researchers from different fields) use, misuse, understand, and misunderstand data analysis methods in scientific, business, political, social, and other settings.*
 *In my spare time, I write books for my students and develop open-source data analysis software.*
